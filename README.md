@@ -53,11 +53,12 @@ If you prefer using Docker, follow these steps:
 
 3. **Access the application**
 The app will be available at: `http://localhost:8080`
+Para ejecutar el proyecto con Laravel Sail, se ha configurado el puerto 8080. La API es accesible en http://localhost:8080/api/
 ---
 
-## Local Development (Without Docker)
+<!-- ## Local Development (Without Docker)
 
 1. **Serve the application**
 ```bash
-php artisan serve
+php artisan serve -->
 ```

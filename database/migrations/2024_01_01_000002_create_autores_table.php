@@ -8,15 +8,15 @@ return new class extends Migration
 {
     public function up(): void
     {
-        Schema::table('users', function (Blueprint $table) {
-            $table->string('second_email')->nullable()->unique()->after('email');
+        Schema::create('autores', function (Blueprint $table) {
+            $table->id();
+            $table->string('nombre', 150);
+            $table->timestamps();
         });
     }
 
     public function down(): void
     {
-        Schema::table('users', function (Blueprint $table) {
-            $table->dropColumn('second_email');
-        });
+        Schema::dropIfExists('autores');
     }
 };
